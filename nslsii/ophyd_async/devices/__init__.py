@@ -26,13 +26,33 @@ from .shutter import (
     ShutterStatus,
 )
 from .slits import SlitCenter, SlitGap, Slits, move_slits
+from .eiger import (
+    Eiger1DriverIO,
+    Eiger2DriverIO,
+    EigerAcquireLogic,
+    EigerCompressionAlgo,
+    EigerCountingMode,
+    EigerDataSource,
+    EigerDetector,
+    EigerDriverIO,
+    EigerExtGateMode,
+    EigerFileWriterDataLogic,
+    EigerFileWriterDataProvider,
+    EigerHDF5Format,
+    EigerROIMode,
+    EigerStreamHdrDetail,
+    EigerStreamVersion,
+    EigerTriggerLogic,
+    EigerTriggerMode,
+    eiger_array_description,
+)
 from .rbd9103 import (
     RBD9103,
-    RBD9103Range,
-    RBD9103Input,
-    RBD9103SamplingMode,
-    RBD9103InRangeState,
     RBD9103Filter,
+    RBD9103Input,
+    RBD9103InRangeState,
+    RBD9103Range,
+    RBD9103SamplingMode,
 )
 from .eurotherm3k import (
     Eurotherm3k,
@@ -60,6 +80,7 @@ from .xspress3 import (
 
 
 __all__ = [
+<<<<<<< HEAD
     "AxisSuffix",
     "KBMirror",
     "InterlockAcknowledge",
@@ -85,6 +106,26 @@ __all__ = [
     "SlitGap",
     "Slits",
     "move_slits",
+=======
+    "Eiger1DriverIO",
+    "Eiger2DriverIO",
+    "EigerAcquireLogic",
+    "EigerCompressionAlgo",
+    "EigerCountingMode",
+    "EigerDataSource",
+    "EigerDetector",
+    "EigerDriverIO",
+    "EigerExtGateMode",
+    "EigerFileWriterDataLogic",
+    "EigerFileWriterDataProvider",
+    "EigerHDF5Format",
+    "EigerROIMode",
+    "EigerStreamHdrDetail",
+    "EigerStreamVersion",
+    "EigerTriggerLogic",
+    "EigerTriggerMode",
+    "eiger_array_description",
+>>>>>>> 592a7a4 (Add ophyd-async implementation for Eiger)
     "RBD9103",
     "RBD9103Range",
     "RBD9103Input",
