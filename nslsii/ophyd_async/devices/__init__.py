@@ -44,7 +44,7 @@ from .eiger import (
     EigerStreamVersion,
     EigerTriggerLogic,
     EigerTriggerMode,
-    eiger_array_description,
+    Pilatus4DriverIO,
 )
 from .rbd9103 import (
     RBD9103,
@@ -80,7 +80,6 @@ from .xspress3 import (
 
 
 __all__ = [
-<<<<<<< HEAD
     "AxisSuffix",
     "KBMirror",
     "InterlockAcknowledge",
@@ -106,7 +105,6 @@ __all__ = [
     "SlitGap",
     "Slits",
     "move_slits",
-=======
     "Eiger1DriverIO",
     "Eiger2DriverIO",
     "EigerAcquireLogic",
@@ -124,8 +122,7 @@ __all__ = [
     "EigerStreamVersion",
     "EigerTriggerLogic",
     "EigerTriggerMode",
-    "eiger_array_description",
->>>>>>> 592a7a4 (Add ophyd-async implementation for Eiger)
+    "Pilatus4DriverIO",
     "RBD9103",
     "RBD9103Range",
     "RBD9103Input",
